@@ -20,12 +20,6 @@ except ImportError:
 stats = defaultdict(int)
 packet_log = []
 
-BANNER = r"""
-╔═══════════════════════════════════════════════════════╗
-║          CodeAlpha — Basic Network Sniffer            ║
-║              Task 1 | Cybersecurity Intern            ║
-╚═══════════════════════════════════════════════════════╝
-"""
 
 PROTO_MAP = {6: "TCP", 17: "UDP", 1: "ICMP"}
 
